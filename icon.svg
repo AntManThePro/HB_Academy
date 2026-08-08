@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff87"/>
+      <stop offset="50%" stop-color="#60efff"/>
+      <stop offset="100%" stop-color="#ff0080"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#071426"/>
+  <rect x="24" y="24" width="464" height="464" rx="80" fill="none" stroke="url(#g)" stroke-width="12" filter="url(#glow)"/>
+  <!-- Stylized hood canopy -->
+  <path d="M100 280 Q256 120 412 280 L380 320 Q256 200 132 320 Z" fill="none" stroke="#00ff87" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
+  <!-- Duct rise -->
+  <rect x="230" y="160" width="52" height="90" rx="8" fill="none" stroke="#60efff" stroke-width="10"/>
+  <!-- Fan circle -->
+  <circle cx="256" cy="130" r="38" fill="none" stroke="#ff0080" stroke-width="10" filter="url(#glow)"/>
+  <circle cx="256" cy="130" r="12" fill="#ffcc00"/>
+  <!-- Blades suggestion -->
+  <path d="M256 100 L256 160 M226 130 L286 130" stroke="#ffcc00" stroke-width="6" stroke-linecap="round"/>
+  <!-- HB text -->
+  <text x="256" y="420" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="92" font-weight="900" fill="url(#g)" filter="url(#glow)">HB</text>
+  <text x="256" y="465" text-anchor="middle" font-family="monospace" font-size="22" fill="#60efff" letter-spacing="4">ACADEMY</text>
+</svg>
